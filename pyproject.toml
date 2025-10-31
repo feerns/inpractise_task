@@ -1,0 +1,17 @@
+[project]
+name = "inpractise-task"
+version = "0.1.0"
+description = "Repo that contains the solution for InPractise Data Engineer task"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "beautifulsoup4>=4.14.2",
+    "lxml>=6.0.2",
+    "pydantic>=2.12.3",
+    "requests>=2.32.5",
+]
+
+[dependency-groups]
+dev = [
+    "datamodel-code-generator>=0.35.0",
+]

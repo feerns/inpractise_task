@@ -1,0 +1,10 @@
+.venv/
+.idea/
+schema.json
+__pycache__/
+*.pyc
+.env
+.DS_Store
+.vscode/
+logs/
+*.log
